@@ -84,6 +84,7 @@ Repo [`evals/cases/`](evals/cases/) altında **105 regression vakası** içerir.
 ```bash
 python3 -m pip install -r requirements-dev.txt
 python3 scripts/validate-package.py
+python3 scripts/validate-benchmark.py
 ```
 
 Benchmark yaklaşımı için [`docs/BENCHMARKING.md`](docs/BENCHMARKING.md), tasarım ilkeleri için [`docs/PHILOSOPHY.md`](docs/PHILOSOPHY.md) dosyasına bakabilirsin.
